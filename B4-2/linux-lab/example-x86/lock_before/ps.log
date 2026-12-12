@@ -1,0 +1,94 @@
+@@ 2026-12-12T17:11:19.400+09:00
+agent        742       8 66 17:11 ?        00:00:00 /workspace/scratch/4aba98de3d17/linux-lab/bin/agent-leak-app-x86
+    PID    PPID     LWP STAT %CPU   RSS WCHAN                  COMMAND
+    742       8     742 Rs   50.0  1004 -                      agent-leak-app-
+
+@@ 2026-12-12T17:11:21.442+09:00
+agent        742       8  2 17:11 ?        00:00:00 /workspace/scratch/4aba98de3d17/linux-lab/bin/agent-leak-app-x86
+agent        749     742  2 17:11 ?        00:00:00 /workspace/scratch/4aba98de3d17/linux-lab/bin/agent-leak-app-x86
+    PID    PPID     LWP STAT %CPU   RSS WCHAN                  COMMAND
+    742       8     742 Ss    2.8  1044 do_wait                agent-leak-app-
+    749     742     749 SN    2.0 16700 do_select              agent-leak-app-
+
+@@ 2026-12-12T17:11:23.481+09:00
+agent        742       8  1 17:11 ?        00:00:00 /workspace/scratch/4aba98de3d17/linux-lab/bin/agent-leak-app-x86
+agent        749     742  0 17:11 ?        00:00:00 /workspace/scratch/4aba98de3d17/linux-lab/bin/agent-leak-app-x86
+    PID    PPID     LWP STAT %CPU   RSS WCHAN                  COMMAND
+    742       8     742 Ss    1.4  1044 do_wait                agent-leak-app-
+    749     742     749 SN    0.9 16700 do_select              agent-leak-app-
+
+@@ 2026-12-12T17:11:25.521+09:00
+agent        742       8  0 17:11 ?        00:00:00 /workspace/scratch/4aba98de3d17/linux-lab/bin/agent-leak-app-x86
+agent        749     742  0 17:11 ?        00:00:00 /workspace/scratch/4aba98de3d17/linux-lab/bin/agent-leak-app-x86
+    PID    PPID     LWP STAT %CPU   RSS WCHAN                  COMMAND
+    742       8     742 Ss    0.9  1044 do_wait                agent-leak-app-
+    749     742     749 SN    0.6 16700 do_select              agent-leak-app-
+
+@@ 2026-12-12T17:11:27.563+09:00
+agent        742       8  0 17:11 ?        00:00:00 /workspace/scratch/4aba98de3d17/linux-lab/bin/agent-leak-app-x86
+agent        749     742  0 17:11 ?        00:00:00 /workspace/scratch/4aba98de3d17/linux-lab/bin/agent-leak-app-x86
+    PID    PPID     LWP STAT %CPU   RSS WCHAN                  COMMAND
+    742       8     742 Ss    0.7  1044 do_wait                agent-leak-app-
+    749     742     749 SNl   0.4 16768 futex_wait             agent-leak-app-
+    749     742     786 SNl   0.0 16768 do_select              agent-leak-app-
+    749     742     787 SNl   0.0 16768 do_select              agent-leak-app-
+
+@@ 2026-12-12T17:11:29.602+09:00
+agent        742       8  0 17:11 ?        00:00:00 /workspace/scratch/4aba98de3d17/linux-lab/bin/agent-leak-app-x86
+agent        749     742  0 17:11 ?        00:00:00 /workspace/scratch/4aba98de3d17/linux-lab/bin/agent-leak-app-x86
+    PID    PPID     LWP STAT %CPU   RSS WCHAN                  COMMAND
+    742       8     742 Ss    0.5  1044 do_wait                agent-leak-app-
+    749     742     749 SNl   0.3 16768 futex_wait             agent-leak-app-
+    749     742     786 SNl   0.0 16768 futex_wait             agent-leak-app-
+    749     742     787 SNl   0.0 16768 futex_wait             agent-leak-app-
+
+@@ 2026-12-12T17:11:31.641+09:00
+agent        742       8  0 17:11 ?        00:00:00 /workspace/scratch/4aba98de3d17/linux-lab/bin/agent-leak-app-x86
+agent        749     742  0 17:11 ?        00:00:00 /workspace/scratch/4aba98de3d17/linux-lab/bin/agent-leak-app-x86
+    PID    PPID     LWP STAT %CPU   RSS WCHAN                  COMMAND
+    742       8     742 Ss    0.4  1044 do_wait                agent-leak-app-
+    749     742     749 SNl   0.3 16768 futex_wait             agent-leak-app-
+    749     742     786 SNl   0.0 16768 futex_wait             agent-leak-app-
+    749     742     787 SNl   0.0 16768 futex_wait             agent-leak-app-
+
+@@ 2026-12-12T17:11:33.679+09:00
+agent        742       8  0 17:11 ?        00:00:00 /workspace/scratch/4aba98de3d17/linux-lab/bin/agent-leak-app-x86
+agent        749     742  0 17:11 ?        00:00:00 /workspace/scratch/4aba98de3d17/linux-lab/bin/agent-leak-app-x86
+    PID    PPID     LWP STAT %CPU   RSS WCHAN                  COMMAND
+    742       8     742 Ss    0.4  1044 do_wait                agent-leak-app-
+    749     742     749 SNl   0.2 16768 futex_wait             agent-leak-app-
+    749     742     786 SNl   0.0 16768 futex_wait             agent-leak-app-
+    749     742     787 SNl   0.0 16768 futex_wait             agent-leak-app-
+
+@@ 2026-12-12T17:11:35.718+09:00
+agent        742       8  0 17:11 ?        00:00:00 /workspace/scratch/4aba98de3d17/linux-lab/bin/agent-leak-app-x86
+agent        749     742  0 17:11 ?        00:00:00 /workspace/scratch/4aba98de3d17/linux-lab/bin/agent-leak-app-x86
+    PID    PPID     LWP STAT %CPU   RSS WCHAN                  COMMAND
+    742       8     742 Ss    0.3  1044 do_wait                agent-leak-app-
+    749     742     749 SNl   0.2 16768 futex_wait             agent-leak-app-
+    749     742     786 SNl   0.0 16768 futex_wait             agent-leak-app-
+    749     742     787 SNl   0.0 16768 futex_wait             agent-leak-app-
+
+@@ 2026-12-12T17:11:37.759+09:00
+agent        742       8  0 17:11 ?        00:00:00 /workspace/scratch/4aba98de3d17/linux-lab/bin/agent-leak-app-x86
+agent        749     742  0 17:11 ?        00:00:00 /workspace/scratch/4aba98de3d17/linux-lab/bin/agent-leak-app-x86
+    PID    PPID     LWP STAT %CPU   RSS WCHAN                  COMMAND
+    742       8     742 Ss    0.3  1044 do_wait                agent-leak-app-
+    749     742     749 SNl   0.2 16768 futex_wait             agent-leak-app-
+    749     742     786 SNl   0.0 16768 futex_wait             agent-leak-app-
+    749     742     787 SNl   0.0 16768 futex_wait             agent-leak-app-
+
+@@ 2026-12-12T17:11:39.799+09:00
+agent        742       8  0 17:11 ?        00:00:00 /workspace/scratch/4aba98de3d17/linux-lab/bin/agent-leak-app-x86
+agent        749     742  0 17:11 ?        00:00:00 /workspace/scratch/4aba98de3d17/linux-lab/bin/agent-leak-app-x86
+    PID    PPID     LWP STAT %CPU   RSS WCHAN                  COMMAND
+    742       8     742 Ss    0.2  1044 do_wait                agent-leak-app-
+    749     742     749 SNl   0.1 16768 futex_wait             agent-leak-app-
+    749     742     786 SNl   0.0 16768 futex_wait             agent-leak-app-
+    749     742     787 SNl   0.0 16768 futex_wait             agent-leak-app-
+
+@@ 2026-12-12T17:11:41.837+09:00
+agent        742       8  0 17:11 ?        00:00:00 [agent-leak-app-] <defunct>
+    PID    PPID     LWP STAT %CPU   RSS WCHAN                  COMMAND
+    742       8     742 Zs    0.2     0 -                      agent-leak-app-
+

@@ -1,0 +1,12 @@
+{
+  "parent": 213,
+  "memory": 512,
+  "cpu": 90,
+  "thread": "false",
+  "seconds": 39.655,
+  "manual": false,
+  "returncode": -15,
+  "cleanup_rc": -15,
+  "arch": "x86",
+  "monitor_rc": 0
+}

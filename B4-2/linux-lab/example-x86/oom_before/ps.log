@@ -1,0 +1,40 @@
+@@ 2026-12-12T17:09:08.393+09:00
+agent         13       8 99 17:09 ?        00:00:00 /workspace/scratch/4aba98de3d17/linux-lab/bin/agent-leak-app-x86
+    PID    PPID     LWP STAT %CPU   RSS WCHAN                  COMMAND
+     13       8      13 Rs   75.0  1000 -                      agent-leak-app-
+
+@@ 2026-12-12T17:09:10.433+09:00
+agent         13       8  3 17:09 ?        00:00:00 /workspace/scratch/4aba98de3d17/linux-lab/bin/agent-leak-app-x86
+agent         20      13  3 17:09 ?        00:00:00 /workspace/scratch/4aba98de3d17/linux-lab/bin/agent-leak-app-x86
+    PID    PPID     LWP STAT %CPU   RSS WCHAN                  COMMAND
+     13       8      13 Ss    3.8  1040 do_wait                agent-leak-app-
+     20      13      20 SN    3.0 16640 do_select              agent-leak-app-
+
+@@ 2026-12-12T17:09:12.471+09:00
+agent         13       8  1 17:09 ?        00:00:00 /workspace/scratch/4aba98de3d17/linux-lab/bin/agent-leak-app-x86
+agent         20      13  2 17:09 ?        00:00:00 /workspace/scratch/4aba98de3d17/linux-lab/bin/agent-leak-app-x86
+    PID    PPID     LWP STAT %CPU   RSS WCHAN                  COMMAND
+     13       8      13 Ss    1.9  1040 do_wait                agent-leak-app-
+     20      13      20 SN    2.2 42244 do_select              agent-leak-app-
+
+@@ 2026-12-12T17:09:14.542+09:00
+agent         13       8  1 17:09 ?        00:00:00 /workspace/scratch/4aba98de3d17/linux-lab/bin/agent-leak-app-x86
+agent         20      13  1 17:09 ?        00:00:00 /workspace/scratch/4aba98de3d17/linux-lab/bin/agent-leak-app-x86
+    PID    PPID     LWP STAT %CPU   RSS WCHAN                  COMMAND
+     13       8      13 Ss    1.2  1040 do_wait                agent-leak-app-
+     20      13      20 SN    1.8 67848 do_select              agent-leak-app-
+
+@@ 2026-12-12T17:09:16.578+09:00
+agent         13       8  0 17:09 ?        00:00:00 /workspace/scratch/4aba98de3d17/linux-lab/bin/agent-leak-app-x86
+agent         20      13  1 17:09 ?        00:00:00 /workspace/scratch/4aba98de3d17/linux-lab/bin/agent-leak-app-x86
+    PID    PPID     LWP STAT %CPU   RSS WCHAN                  COMMAND
+     13       8      13 Ss    0.9  1040 do_wait                agent-leak-app-
+     20      13      20 SN    1.3 67848 do_select              agent-leak-app-
+
+@@ 2026-12-12T17:09:18.614+09:00
+agent         13       8  0 17:09 ?        00:00:00 /workspace/scratch/4aba98de3d17/linux-lab/bin/agent-leak-app-x86
+agent         20      13  1 17:09 ?        00:00:00 /workspace/scratch/4aba98de3d17/linux-lab/bin/agent-leak-app-x86
+    PID    PPID     LWP STAT %CPU   RSS WCHAN                  COMMAND
+     13       8      13 Ss    0.7  1040 do_wait                agent-leak-app-
+     20      13      20 SN    1.4 93452 do_select              agent-leak-app-
+
